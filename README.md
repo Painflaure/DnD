@@ -6,11 +6,11 @@
 
 ## 📚 Документация
 
-- [Техническое задание](docs/technical-specification.md)
-- [Функциональные требования](docs/requirements/functional.md)
-- [Нефункциональные требования](docs/requirements/non-functional.md)
-- [Пользовательские истории (User Stories)](docs/requirements/user-stories.md)
-- [ERD и диаграммы БД](docs/diagrams/erd/README.md)
+- [Техническое задание](unctional.md)
+- [Функциональные требования]()
+- [Нефункциональные требования]()
+- [Пользовательские истории (User Stories)]()
+- [ERD и диаграммы БД]()
 
 ## 🛠 Технологии
 
